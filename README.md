@@ -1,8 +1,15 @@
 # Sürü • Windows masaüstü
 
-Sürü, büyükbaş hayvan kayıtlarını, süt üretimini, sağlık kontrollerini ve gelir-gider takibini tek uygulamada toplar. YMH219 Nesne Tabanlı Programlama dersi için C# ve PostgreSQL ile geliştirilmiştir.
+## [Proje raporunu burada oku →](RAPOR.md)
 
-[Proje raporunu aç (PDF)](docs/Suru-NTP-230541024.pdf)
+**YMH219 · Kahraman Kaya · 23 sayfa**  
+[PDF’yi indir](https://github.com/nmrhk8375/Suru/raw/refs/heads/main/docs/Suru-NTP-230541024.pdf) · [PDF önizlemesi](docs/Suru-NTP-230541024.pdf) · [Uygulama ekranları](RAPOR.md#sayfa-11) · [Veritabanı](RAPOR.md#sayfa-17)
+
+<a href="RAPOR.md"><img src="docs/sayfalar/sayfa-01.png" width="260" alt="Sürü proje raporu kapağı — tüm sayfaları aç"></a>
+
+## Proje
+
+Sürü, büyükbaş hayvan kayıtlarını, süt üretimini, sağlık kontrollerini ve gelir-gider takibini tek uygulamada toplar. YMH219 Nesne Tabanlı Programlama dersi için C# ve PostgreSQL ile geliştirilmiştir.
 
 ## Derleme
 
