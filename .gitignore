@@ -1,0 +1,15 @@
+.vs/
+bin/
+obj/
+packages/
+lib/
+*.user
+*.suo
+*.pdb
+*.dll
+*.exe
+*.log
+.env*
+db-key
+*.dump
+*.backup

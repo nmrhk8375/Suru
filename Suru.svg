@@ -1,0 +1,27 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+ <linearGradient id="meadow" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#259D76"/><stop offset="1" stop-color="#084635"/></linearGradient>
+ <linearGradient id="nose" x2="0" y2="1"><stop stop-color="#ffccab"/><stop offset="1" stop-color="#f29b7b"/></linearGradient>
+ <path id="head" d="M69 113Q67 62 128 62Q189 62 187 113L177 178Q172 213 128 213Q84 213 79 178Z"/>
+ <clipPath id="mask"><use xlink:href="#head"/></clipPath>
+ <g id="side">
+ <path fill="#FAD998" d="M104 76Q72 78 69 40Q68 34 74 37Q89 57 114 60Z"/>
+ <path fill="#fff9eb" d="M92 91Q71 69 29 81Q25 108 52 121Q68 128 84 116Z"/>
+ <path fill="#142F32" d="M76 94Q59 84 38 88Q45 112 70 112Z"/>
+ </g>
+</defs>
+<rect x="5" y="5" width="246" height="246" rx="58" fill="url(#meadow)"/>
+<rect x="7" y="7" width="242" height="242" rx="56" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="3"/>
+<use xlink:href="#side"/><use xlink:href="#side" transform="translate(256) scale(-1 1)"/>
+<path fill="#FFBE3F" d="M199 112L212 120L212 141Q212 145 208 145H191Q187 145 187 141V120Z"/>
+<circle cx="199.5" cy="125" r="3.8" fill="#71461A"/>
+<use xlink:href="#head" fill="#FFFAED"/>
+<g clip-path="url(#mask)" fill="#142F32">
+ <path d="M55 67L105 54C134 94 109 91 115 116C119 141 93 151 66 135Z"/>
+ <path d="M140 55Q137 81 160 87Q173 90 193 80L183 55Z"/>
+</g>
+<ellipse cx="96" cy="117" rx="8" ry="11" fill="#fff"/>
+<ellipse cx="160" cy="117" rx="8" ry="11" fill="#142F32"/>
+<path fill="url(#nose)" d="M128 151C158 151 180 156 180 181C180 206 156 219 128 219S76 206 76 181C76 156 98 151 128 151Z"/>
+<g fill="#633E39"><ellipse cx="105" cy="181" rx="7.5" ry="10" transform="rotate(22 105 181)"/><ellipse cx="151" cy="181" rx="7.5" ry="10" transform="rotate(-22 151 181)"/></g>
+</svg>
